@@ -1,8 +1,8 @@
 node_modules
 build
 .firebase
-.env
 
 build
 
 defender
+config.bat
